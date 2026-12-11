@@ -1,0 +1,29 @@
+
+# Dependências
+node_modules/
+**/node_modules/
+
+# Build
+dist/
+dist-ssr/
+
+# Arquivos locais
+.env
+.env.*
+!.env.example
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Configurações do editor
+.vscode/
+.idea/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Cache
+.vite/
