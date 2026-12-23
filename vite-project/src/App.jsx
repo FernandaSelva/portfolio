@@ -1,9 +1,10 @@
-
 import { FolderCode, UserRound } from 'lucide-react';
 import "./App.css";
+import About from "./components/about/About.jsx";
 
 function App() {
   return (
+    <>
   <section className="hero" id="titulo">
 
   <div className="hero-content">
@@ -35,8 +36,9 @@ function App() {
   
   </div>
 
-
 </section>
+<About/>
+</>
     
   );
 }
